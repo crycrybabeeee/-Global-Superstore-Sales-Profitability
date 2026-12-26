@@ -1,0 +1,11 @@
+﻿Cisco Module,Official Module Title,Mapped Project Section,Project Evidence
+1,Data Analytics Projects,Part A and overall workflow,"Project scope, measurable research questions, objectives and the end-to-end analysis plan."
+2,Getting Started with Data Gathering and Investigation,Part A; dataset investigation,"Source review, dataset dimensions, field descriptions, initial data-quality observations and the data dictionary."
+3,Preparing and Cleaning Data for Analysis,Part B; preparation checks,"Review of the tab-delimited source, missing-value and duplicate checks, date/value checks, UTF-8 CSV preparation and cleaning log."
+4,Transforming Data with Excel,Part B; calculated columns,"Formula-based fields: Profit Status, Order Month, Days to Ship and Sales Band, with the calculated results filled through the dataset."
+5,Analyze the Data Using Statistics,Part B; exploratory statistics,"Descriptive statistics, exploratory charts, profit distribution and the retained anomaly at Row ID 35398 (Sales = 0; Profit = -1.11)."
+6,Introduction to Relational Databases and SQL,Part C; relational design,"The global_superstore database, superstore_sales and customers tables, primary keys, Customer_ID foreign-key relationship and CSV imports."
+7,Introduction to Structured Queries,Part C; SQL analysis,"Five analytical queries using filters, aggregates, grouping, HAVING and sorting, plus two multi-table JOIN analyses and validation."
+8,Introduction to Tableau,Part D; dashboard development,"Bar comparisons, annual trend lines, country sales map, Category and Market filters, and the published Tableau Public dashboard."
+9,Ethics and Bias in Data,Part E; ethics and bias audit,"Discussion of dataset age and scope, coverage and selection bias, unavailable demographics, simulated customer labels, privacy and limits on causal interpretation."
+10,Take the Next Steps,Part D and portfolio presentation,"Executive summary, top findings, actionable recommendations, published dashboard link and an organised shareable project portfolio."

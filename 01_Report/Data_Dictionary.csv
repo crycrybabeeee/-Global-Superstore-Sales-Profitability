@@ -1,0 +1,28 @@
+﻿Field,Data type,Description,Role / validation note
+Category,Text,"Product category (Furniture, Office Supplies, Technology).",Dimension; three main values; aggregated reporting.
+City,Text,City associated with the transaction.,Geographic attribute; not a key; aggregate for public views.
+Country,Text,Country associated with the transaction.,Geographic dimension used in the country map.
+Customer ID,Text,Identifier assigned to a customer.,"Customer key: PK in customers; FK in superstore_sales; 4,873 unique, no missing in check. Restrict/pseudonymise."
+Customer Name,Text,Customer display name.,Customer attribute; one name per Customer ID in this file; do not expose publicly.
+Discount,Decimal (0–1),Discount rate on the transaction line.,Measure; observed range within 0–1.
+Market,Text,"Market grouping (APAC, EU, US, LATAM, EMEA, Africa, Canada).",Categorical dimension; Tableau filter.
+Record_Count,Integer,Record-count indicator for each line.,1 per line in source; header renamed from 记录数.
+Order Date,Date,Date the order was placed.,Time dimension; 2011-01-01 to 2014-12-31.
+Order ID,Text,Identifier for the customer order.,Repeats where an order contains multiple product lines; not unique per row.
+Order Priority,Text,Priority assigned to the order.,Categorical field; standardise spelling/case if recoded.
+Product ID,Text,Identifier assigned to a product.,Repeats across transaction lines; not the line-level key.
+Product Name,Text,Descriptive product name.,Text attribute; encoding and naming can be checked before text analysis.
+Profit,Decimal / currency,Profit recorded for the transaction line.,"Measure; negative/zero/positive are business outcomes; 12,544 negative and 668 zero."
+Quantity,Integer,Units in the transaction line.,Measure; positive values in reviewed checks.
+Region,Text,Geographical region grouping.,Categorical dimension for regional comparisons.
+Row ID,Integer,Unique transaction-line identifier.,"Primary key for superstore_sales; 51,290 unique values; zero duplicates."
+Sales,Decimal / currency,Sales value for the transaction line.,Measure; Row_ID 35398 has zero sales and -1.11 profit; retained for investigation.
+Segment,Text,"Customer segment (Consumer, Corporate, Home Office).",Categorical dimension; three main values.
+Ship Date,Date,Date the order was shipped.,Time field; no ship date before order date in reviewed checks.
+Ship Mode,Text,Shipping method used for the order.,Categorical dimension.
+Shipping Cost,Decimal / currency,Shipping cost associated with the transaction line.,Measure; non-negative and non-missing in reviewed checks.
+State,Text,State/province associated with the transaction.,Geographic attribute; interpret with Country.
+Sub-Category,Text,Detailed product grouping under Category.,Categorical dimension; Tables was the only sub-category with aggregate loss.
+Year,Integer,Year associated with the transaction/order date.,Time attribute; 2011–2014.
+Market2,Text,Additional market/territory grouping supplied by source.,Keep separate from Market; do not assume definitions are identical.
+weeknum,Integer,Week number supplied for the transaction date.,Time attribute; source calendar convention is not documented.
